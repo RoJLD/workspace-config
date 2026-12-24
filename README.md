@@ -7,3 +7,7 @@ Workspace-level config the project repos do NOT carry, backed up so it travels a
 
 The Claude Code auto-memory (`~/.claude/projects/c--Users-rdenis-VScode/memory/`) is intentionally NOT
 committed here — copy it by hand if you want it on another machine (see the note from the session).
+
+## License
+
+[MIT](LICENSE).
